@@ -1,0 +1,56 @@
+{
+  "name": "playwright-ecommerce",
+  "version": "1.0.0",
+  "description": "Complete Playwright automation project for ecommerce website testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:api": "playwright test --project=api",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=safari",
+    "report": "allure open reports/allure-report",
+    "report:generate": "allure generate reports/allure-results --clean -o reports/allure-report",
+    "test:parallel": "playwright test --workers=4",
+    "test:serial": "playwright test --workers=1",
+    "test:grep": "playwright test --grep",
+    "test:list": "playwright test --list",
+    "test:trace": "playwright show-trace",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "clean": "rimraf test-results reports",
+    "pretest": "npm run clean",
+    "posttest": "npm run report:generate"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "ecommerce",
+    "testing",
+    "e2e"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "allure-commandline": "^2.34.1",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "allure-playwright": "^2.10.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^1.0.0",
+    "prettier": "^3.1.1",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.3.1",
+    "chai": "^4.3.10"
+  }
+}

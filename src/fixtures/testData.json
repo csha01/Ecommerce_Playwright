@@ -1,0 +1,89 @@
+{
+  "users": {
+    "validUser": {
+      "email": "testuser@example.com",
+      "password": "TestPass123!",
+      "firstName": "Test",
+      "lastName": "User"
+    },
+    "invalidUser": {
+      "email": "invalid@example.com",
+      "password": "WrongPass123!"
+    },
+    "lockedUser": {
+      "email": "locked@example.com",
+      "password": "TestPass123!"
+    }
+  },
+  "products": {
+    "validProduct": {
+      "name": "Test Product",
+      "price": 29.99,
+      "description": "This is a test product description"
+    },
+    "expensiveProduct": {
+      "name": "Premium Product",
+      "price": 199.99
+    }
+  },
+  "addresses": {
+    "validAddress": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "phone": "1234567890",
+      "address1": "123 Main Street",
+      "address2": "Apt 4B",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10001",
+      "country": "US"
+    },
+    "invalidAddress": {
+      "firstName": "",
+      "lastName": "Doe",
+      "email": "invalid-email",
+      "address1": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "1234"
+    }
+  },
+  "payment": {
+    "validCard": {
+      "cardNumber": "4111111111111111",
+      "expiry": "12/25",
+      "cvc": "123",
+      "name": "John Doe"
+    },
+    "invalidCard": {
+      "cardNumber": "1234567890123456",
+      "expiry": "01/20",
+      "cvc": "12",
+      "name": ""
+    }
+  },
+  "searchTerms": {
+    "valid": ["laptop", "phone", "headphones", "camera"],
+    "invalid": ["xyz123nonexistent", "asdfghjkl"],
+    "partial": ["lap", "cam", "head"]
+  },
+  "coupons": {
+    "validCoupon": "SAVE10",
+    "expiredCoupon": "EXPIRED20",
+    "invalidCoupon": "INVALID30"
+  },
+  "categories": {
+    "electronics": "Electronics",
+    "clothing": "Clothing",
+    "books": "Books",
+    "home": "Home & Garden"
+  },
+  "sortOptions": {
+    "priceAsc": "price-asc",
+    "priceDesc": "price-desc",
+    "nameAsc": "name-asc",
+    "nameDesc": "name-desc",
+    "rating": "rating"
+  }
+}
